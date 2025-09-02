@@ -1,0 +1,21 @@
+@use './variables' as *;
+@use 'sass:map';
+
+// Тут своровал у тебя, т.к. не был уверен, что мой тебя устроит (который в гистах ты видела)
+@mixin media($breakpoint, $type: max) {
+    $size: map.get($breakpoints, $breakpoint);
+  
+    @if $size {
+      @if $type == min {
+        @media (min-width: $size) {
+          @content;
+        }
+      } @else if $type == max {
+        @media (max-width: $size) {
+          @content;
+        }
+      }
+    } @else {
+      @warn "Нет такого брейкпоинта: `#{$breakpoint}`.";
+    }
+}

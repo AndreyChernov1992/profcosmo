@@ -1,0 +1,69 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+@use '@/src/app/styles/mixins' as *;
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgba($gray-color, 0.95);
+    gap: 15px;
+    min-width: 500px;
+
+    @include media('md') {
+        margin: 40px;
+    }
+
+    @include media('xs') {
+        margin: 0;
+        padding: 5px;
+        min-width: 100%;
+    }
+}
+
+.title {
+    @include large-font;
+
+    margin-bottom: 0;
+}
+
+.description {
+    @include small-font;
+}
+
+.registerLink {
+    @include small-font;
+    color: $blue-color;
+    text-decoration: none;
+}
+
+.submitButton {
+    align-self: self-end;
+    margin-top: 40px;
+}
+
+.errorWrapper {
+    display: flex;
+    width: 100%;
+    min-height: 40px;
+    justify-content: center;
+    align-items: center;
+    background-color: none; 
+    border: none;
+}
+
+.errorWrapper_active {
+    background-color: rgba($red-color, 0.7); 
+    border: 1px solid $red-color;
+}
+
+.loginError {
+    @include small-font;
+
+    display: none;
+}
+
+.loginError_active {
+    display: flex;
+}

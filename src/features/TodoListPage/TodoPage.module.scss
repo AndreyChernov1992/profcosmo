@@ -1,0 +1,16 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+@use '@/src/app/styles/mixins' as *;
+
+.description {
+    @include medium-font;
+}
+
+.container {
+    justify-content: space-between;
+
+    @include media('md') {
+        flex-direction: column;
+        justify-content: center;
+    }
+}

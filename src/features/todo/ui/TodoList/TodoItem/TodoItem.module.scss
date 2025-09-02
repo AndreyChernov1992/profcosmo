@@ -1,0 +1,37 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+
+.item {
+    display: flex;
+    gap: 10px;
+    text-decoration: none;
+    border: 2px dotted $blue-color;
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.content__finished {
+    text-decoration: line-through;
+    color: $white-color;
+}
+
+.title {
+    @include medium-font;
+    margin-bottom: 0
+}
+
+.description,
+.date {
+    @include small-font;
+}
+
+.checkbox {
+    flex-direction: row;
+    align-self: center;
+}

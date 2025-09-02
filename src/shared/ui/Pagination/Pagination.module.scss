@@ -1,0 +1,16 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/mixins' as *;
+
+.pagination {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.pageInfo {
+    @include small-font;
+
+    @include media('xs') {
+        text-align: center;
+    }
+}

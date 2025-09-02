@@ -1,0 +1,13 @@
+@use '@/src/app/styles/mixins' as *;
+
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.image {
+    @include media('md') {
+        padding: 0 5px;
+        width: 100%;
+    }
+}

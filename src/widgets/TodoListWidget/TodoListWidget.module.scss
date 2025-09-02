@@ -1,0 +1,17 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+@use '@/src/app/styles/mixins' as *;
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgba($gray-color, 0.95);
+    gap: 15px;
+
+    @include media('xs') {
+        margin: 0;
+        padding: 5px;
+    }
+}

@@ -1,0 +1,38 @@
+@use './variables' as *;
+
+@mixin medium-font {
+    color: $white-color;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    margin-bottom: 28px;
+}
+
+@mixin large-font {
+    color: $white-color;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 48px;
+    margin-bottom: 28px;
+}
+
+@mixin small-font {
+    color: $white-color;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+@mixin error-font {
+    color: $white-color;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 22px;
+}
+
+@mixin small-error-font {
+    color: $white-color;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+}

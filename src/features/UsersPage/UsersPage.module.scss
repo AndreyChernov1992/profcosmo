@@ -1,0 +1,9 @@
+@use '@/src/app/styles/mixins' as *;
+
+.container {
+    justify-content: flex-start;
+
+    @include media('md') {
+        justify-content: center;
+    }
+}

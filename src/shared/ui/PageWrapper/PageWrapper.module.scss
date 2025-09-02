@@ -1,0 +1,20 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+@use '@/src/app/styles/mixins' as *;
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+    padding: 50px;
+    background-color: $gray-color;
+    gap: 20px;
+
+    @include media('xs') {
+        padding: 0;
+    }
+}
+
+.description {
+    @include medium-font;
+}

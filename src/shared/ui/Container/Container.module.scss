@@ -1,0 +1,26 @@
+@use '@/src/app/styles/mixins' as *;
+
+.container {
+    position: relative;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    min-height: 500px;
+    overflow: hidden;
+}
+  
+.content {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    z-index: 1;
+
+    @include media('md') {
+        justify-content: center;
+    }
+
+    @include media('xs') {
+        gap: 10px;
+    }
+}

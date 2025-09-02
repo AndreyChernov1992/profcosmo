@@ -1,0 +1,14 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+
+.select {
+    @include small-font;
+
+    background: none;
+    border: 1px solid $white-color;
+    border-radius: 8px;
+}
+
+.option {
+    color: $blue-color;
+}

@@ -1,0 +1,25 @@
+@use '@/src/app/styles/typography' as *;
+@use '@/src/app/styles/variables' as *;
+@use '@/src/app/styles/mixins' as *;
+
+.button {
+    @include small-font;
+
+    width: 250px;
+    min-height: 56px;
+    border: none;
+    border-radius: 8px;
+
+    @include media('xs') {
+        width: 100%;
+    }
+}
+
+.button_primary {
+    background-color: $blue-color;
+}
+// Допустим это красивая кнопка :)
+.button_secondary { 
+    background: none;
+    border: 2px solid $blue-color;
+}

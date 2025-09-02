@@ -1,0 +1,11 @@
+@use '@/src/app/styles/typography' as *;
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.title {
+    @include large-font;
+}
