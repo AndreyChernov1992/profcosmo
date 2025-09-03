@@ -4,6 +4,10 @@ import { loginAction, registerAction } from '@/src/shared/lib/usersActions';
 
 import { User } from '../lib/types';
 
+const initialState: User[] = [
+  { id: '1', email: 'admin@admin.ru', password: '12345', role: 'admin' },
+];
+
 export const register = createAsyncThunk(
   'users/registerUser',
   async (userData: User) => {
@@ -38,15 +42,10 @@ export const login = createAsyncThunk(
   }
 );
 
-const initialState: User[] = [
-  { id: '1', email: 'admin@admin.ru', password: '12345', role: 'admin' },
-];
-
 const usersSlice = createSlice({
   name: 'users',
   initialState: initialState,
   reducers: {
-    resetUserState: () => initialState,
     toggleRole: (
       state,
       action: PayloadAction<{ id: string; admin: boolean }>
@@ -62,12 +61,12 @@ const usersSlice = createSlice({
   },
   extraReducers: (builder) => {
     builder.addCase(register.fulfilled, (state, action) => {
-      if (action.payload !== undefined) {
+      if (action.payload) {
         state.push(action.payload);
       }
     });
   },
 });
 
-export const { resetUserState, toggleRole } = usersSlice.actions;
+export const { toggleRole } = usersSlice.actions;
 export default usersSlice.reducer;

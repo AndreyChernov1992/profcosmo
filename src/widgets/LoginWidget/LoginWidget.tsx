@@ -29,7 +29,7 @@ export const LoginWidget = ({ status }: LoginWidgetProps) => {
   const [loginError, setLoginError] = useState('');
   const [registerError, setRegisterError] = useState('');
   const router = useRouter();
-  const userId = String(Math.random());
+  const userId = String(Math.floor(Math.random() * 1000));
   const users = useAppSelector((state) => state.users);
   const dispatch = useAppDispatch();
 
